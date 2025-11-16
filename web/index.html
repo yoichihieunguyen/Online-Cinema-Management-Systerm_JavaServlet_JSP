@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chào mừng đến với CHCinema</title>
+    
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0d111c; 
+            color: #fff;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header {
+            background-color: #b30000; 
+            padding: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .btn-login {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #fff;
+            color: #b30000; 
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .btn-login:hover {
+            background-color: #f0f0f0;
+        }
+
+        .hero {
+            padding: 180px 0;
+        }
+        
+        .hero-content {
+            gap: 50px; 
+        }
+
+        .hero-text {
+            flex: 1;
+            max-width: 35%;
+        }
+
+        .hero-text h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #fff;
+            text-transform: uppercase;
+        }
+
+        .hero-text p {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        .hero-image {
+            flex: 1;
+            max-width: 70%;
+        }
+        
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 3px;
+        }
+
+        .footer {
+            background-color: #0d111c;
+            border-top: 1px solid #333;
+            padding: 20px 0;
+            font-size: 0.9rem;
+            color: #888;
+        }
+        
+        .footer .lang span {
+            margin-left: 10px;
+            cursor: pointer;
+        }
+        .footer .lang span:hover {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">CHCinema</a>
+            <nav>
+                <a href="Login/login.jsp" class="btn-login">Đăng nhập</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>MOVIE TIME</h1>
+                <p>Khám phá những bộ phim mới nhất, trải nghiệm điện ảnh tuyệt vời nhất tại CH Cinema ngay hôm nay. Đăng nhập để bắt đầu.</p>
+            </div>
+            
+            <div class="hero-image">
+                <img src="Zimage/cinematheme.jpg" alt="Khán giả rạp chiếu phim">
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <span>© 2025 CHCinema. All rights reserved.</span>
+            <div class="lang">
+                <span>EN</span> | <span>VI</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

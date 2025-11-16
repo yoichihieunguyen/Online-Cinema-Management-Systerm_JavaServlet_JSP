@@ -1,0 +1,136 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Oct 20, 2025, 12:44:30 AM
+    Author     : macbook
+*/
+
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #ebedf2; 
+    color: #333;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* --- Header (Đỏ hồng) --- */
+.header {
+    background-color: #a31f1f; /* Màu đỏ hồng */
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    width: 100%;
+    color: #fff;
+}
+.header .title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+    margin: 0;
+}
+.btn-back {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    width: 80px; /* Đảm bảo nút back có độ rộng */
+}
+.btn-back:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* --- Thân chính (Nội dung) --- */
+.wrap {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* --- Tiêu đề nội dung (Giao dịch của...) --- */
+.info-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.info-box {
+    background-color: #a31f1f; /* Màu đỏ sẫm (giống ảnh) */
+    color: #fff;
+    padding: 15px 20px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.info-box.large {
+    flex-grow: 1; /* Make the customer name box fill the space */
+    text-align: center;
+}
+
+/* --- Khung dữ liệu (Thẻ Card màu trắng) --- */
+.data-frame {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    overflow: hidden; /* Giữ bo tròn cho bảng */
+}
+.table-wrap {
+    width: 100%;
+    overflow-x: auto; 
+    
+    /* Logic cuộn (từ file cũ) */
+    height: 65vh; 
+    overflow-y: auto; 
+}
+
+/* Style cho bảng */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+thead th {
+    background-color: #f9f9f9;
+    font-weight: bold;
+    color: #555;
+    position: sticky;
+    top: 0;
+}
+tbody tr:hover {
+    background-color: #fdfbf2; /* Màu kem khi hover */
+}
+tfoot tr.total-row {
+    background-color: #f9f9f9;
+    border-top: 2px solid #ddd;
+    font-size: 1.1rem;
+}
+.num { text-align: right; }
+.w80 { width: 80px; }
+.w100 { width: 100px; }
+.w120 { width: 120px; }
+.w160 { width: 160px; }
+
+.empty {
+    padding: 20px;
+    text-align: center;
+    font-style: italic;
+    color: #777;
+}

@@ -1,0 +1,178 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Oct 18, 2025, 3:25:10 PM
+    Author     : macbook
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #151d33;
+    color: #ccc;
+}
+
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    background-image: url('../Zimage/logintheme.jpg'); 
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(4px);
+    -webkit-filter: blur(4px);
+    background-color: rgba(0, 0, 0, 0.4); 
+    background-blend-mode: multiply;
+    z-index: -1; 
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+a {
+    text-decoration: none;
+    color: #4dabf7;
+}
+
+/* --- Header --- */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fdfbf2; /* Màu kem giống ảnh */
+    padding: 10px 20px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+.brand {
+    font-size: 1.5rem;
+    margin: 0;
+    color: #d90000; /* Màu đỏ rạp phim */
+}
+.topbar .right {
+    font-size: 0.9rem;
+}
+.topbar .sep {
+    margin: 0 10px;
+    color: #bdbbbb;
+}
+.btn-ghost {
+    color: #555;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.btn-ghost:hover {
+    background-color: #f0f0f0;
+}
+
+/* --- Thanh tìm kiếm (Giữ nguyên) --- */
+.toolbar {
+    display: flex;
+    padding: 15px 20px;
+    background-color: #333; /* Giữ nguyên màu đen */
+    gap: 10px;
+}
+.input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #555;
+    border-radius: 5px;
+    background-color: #f4f4f4;
+}
+.btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #d90000;
+    color: white;
+    font-weight: bold;
+}
+.btn:hover {
+    background-color: #b00000;
+}
+
+/* --- TIÊU ĐỀ SECTION --- */
+.section-head {
+    border-bottom: 2px solid #d90000;
+    margin-bottom: 20px;
+}
+.section-head h2 {
+    margin: 0;
+    padding-bottom: 5px;
+    font-size: 1.8rem;
+    color: #fff;
+}
+
+/* --- DANH SÁCH THẺ PHIM --- */
+.card-list {
+    display: grid;
+    /* Tự động chia 3 hoặc 4 cột tùy độ rộng màn hình */
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #e8e5d1;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card-body {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; 
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;  
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-height: 2.4rem; 
+    text-transform: uppercase;
+}
+
+/* Thông tin phim (Thể loại, Thời lượng...) */
+.movie-info {
+    font-size: 0.9rem;
+    color: #555;
+    flex-grow: 1; 
+}
+
+.info-line {
+    margin-bottom: 8px;
+}
+
+.info-line strong {
+    color: #000;
+}
+
